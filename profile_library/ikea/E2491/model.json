@@ -13,19 +13,23 @@
       "thread"
     ]
   },
-  "measure_description": "Manually measured with a dummy load attached at 25W (average over 600s) and 4 devices, than calculated average of that.",
-  "measure_device": "Shelly PM Mini Gen3",
+  "measure_description": "Manually measurment with 3 plugs in parallel and averaged after",
+  "measure_device": "Zhurui PR10",
   "measure_method": "manual",
-  "mains_voltage": 230,
+  "mains_voltage": 234,
   "name": "GRILLPLATS smart plug",
   "product_url": "https://www.ikea.com/se/en/p/grillplats-plug-smart-60604238/",
   "only_self_usage": true,
-  "standby_power": 0.22,
+  "standby_power": 0.19,
   "standby_power_on": 0.47,
   "authors": [
     {
       "name": "Tim",
       "github": "EinRainerZufall"
+    },
+    {
+      "name": "ZleekWolf",
+      "github": "folfy"
     }
   ]
 }
